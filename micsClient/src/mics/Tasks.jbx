@@ -1,0 +1,24 @@
+[PropertyInfo]
+borderLayout1,java.awt.BorderLayout,false,false, , ,false,<default>
+brdL_Body,java.awt.BorderLayout,false,false, , ,false,<default>
+brdL_Menu,java.awt.BorderLayout,false,false, , ,false,<default>
+FL_Menu,java.awt.FlowLayout,false,false, , ,false,<default>
+FL_Top,java.awt.FlowLayout,false,false, , ,false,<default>
+JInq_Account,tools.TBLabel,false,false, , ,false,<default>
+JL_Account,javax.swing.JLabel,false,false, , ,false,<default>
+JMenuBar,tools.MicsMenuBar,false,false, , ,false,<default>
+jmInq_Account,javax.swing.JMenuItem,false,false, , ,false,<default>
+JPanel_Body,javax.swing.JPanel,false,false, , ,false,<default>
+JPanel_Main,javax.swing.JPanel,false,false, , ,false,<default>
+JPanel_Menu,javax.swing.JPanel,false,false, , ,false,<default>
+JPanel_Top,javax.swing.JPanel,false,false, , ,false,<default>
+JSP_Menu,javax.swing.JScrollPane,false,false, , ,false,<default>
+JSP_Panel,javax.swing.JScrollPane,false,false, , ,false,<default>
+JTF_Account,javax.swing.JTextField,false,false, , ,false,<default>
+JToolBar,tools.MicsToolBar,false,false, , ,false,<default>
+Tahoma11,java.awt.Font,false,false, , ,false,<default>
+[IconNames]
+
+
+
+

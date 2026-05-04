@@ -1,0 +1,31 @@
+<html>
+<head><title>MICS</title>
+	<style type="text/css">
+		<!--
+		.style2 {font-weight: bold; color: #FFFFFF;}
+		-->
+	</style>
+</head>
+<body>
+<div align="center">
+	<table width="950" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td valign="top" bgcolor="#0000FF" class="style2">MindBridge Information Control System</td>
+		   </tr>
+	</table>
+	<applet
+		code		= "mics.MICSMainApplet.class"
+		codebase	= "."
+		name		= "MICS Applet"
+		width		= "950"
+		height		= "580"
+		hspace		= "0"
+		vspace		= "0"
+		archive		= "mics.jar">
+		<param name	="remotehost"	type="String" value="evo"/>
+		<param name	="ODBCName"		type="String" value="MICS3Java"/>
+		<param name	="httpWebPage"	type="String" value="http://evo:8080/micsWebPage/index.jsp/">
+	</applet>
+</div>
+</body>
+</html>

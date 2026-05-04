@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--JBuilder XML Project-->
+<project>
+<property category="generalFormatting" name="blockIndent" value="4"/>
+<property category="generalFormatting" name="tabSize" value="4"/>
+<property category="generalFormatting" name="useTabChar" value="1"/>
+<property category="generalFormatting2" name="blockIndent" value="4"/>
+<property category="generalFormatting2" name="overrideBasicFormatting" value="1"/>
+<property category="generalFormatting2" name="tabSize" value="4"/>
+<property category="generalFormatting2" name="useTabChar" value="1"/>
+<property category="idl" name="ProcessIDL" value="false"/>
+<property category="javaFormatting" name="EventMatch" value="0"/>
+<property category="javaFormatting" name="EventStyle" value="0"/>
+<property category="javaFormatting" name="InstanceVisibility" value="2"/>
+<property category="javaFormatting" name="alignMultilineParenthesis" value="0"/>
+<property category="javaFormatting" name="alwaysClasses" value="1"/>
+<property category="javaFormatting" name="arrayInitDataOnNewLine" value="0"/>
+<property category="javaFormatting" name="classBraceNextLine" value="1"/>
+<property category="javaFormatting" name="extendsOnNewLine" value="0"/>
+<property category="javaFormatting" name="implementsOnNewLine" value="0"/>
+<property category="javaFormatting" name="methodBraceNextLine" value="1"/>
+<property category="javaFormatting" name="otherBraceNextLine" value="1"/>
+<property category="javaFormatting" name="packagePrefixGroups" value="java;javax;BLANK_LINE;java.awt;javax.swing;BLANK_LINE;org;(*)"/>
+<property category="javaFormatting" name="preserveLineBreaks" value="0"/>
+<property category="javaFormatting" name="wrapAtColumn" value="1000"/>
+<property category="javadoc" name="custom.tags.1" value="todo;a;To Do:"/>
+<property category="module" name="ProjectConvertedToEnsureModulesHaveSupportedFeatures" value="1"/>
+<property category="module" name="ProjectConvertedToUseFilesAndDependenciesAsDefaultContent" value="1"/>
+<property category="module" name="ProjectConvertedToUseProperModuleDefaults" value="1"/>
+<property category="module" name="projectConvertedFromModuleExtensionsToModuleFileTypes" value="1"/>
+<property category="personality" name="personality" value="com.borland.jbuilder.personality.UnitTestPersonality com.borland.jbuilder.personality.J2MEPersonality com.borland.primetime.personality.TeamdevPersonality "/>
+<property category="runtime.0" name="BuildTargetOnRun" value="com.borland.jbuilder.build.ProjectBuilder$ProjectBuildAction;make"/>
+<property category="runtime.0" name="ConfigurationName" value="mics Server"/>
+<property category="runtime.0" name="RunnableType" value="com.borland.jbuilder.runtime.ApplicationRunner"/>
+<property category="runtime.0" name="application.class" value="micsServer.micsServerApp"/>
+<property category="runtime.0" name="application.parameters" value="jdbc:odbc:MICS3Java sun.jdbc.odbc.JdbcOdbcDriver MICS3Java"/>
+<property category="runtime.0" name="application.vmparameters" value="-Djava.rmi.server.codebase=&quot;file:/c:/MICS_CWR/micsServer/micsServer.jar&quot; -Djava.security.policy=&quot;file:/c:/MICS_CWR/MICS.policy&quot;"/>
+<property category="runtime.0" name="custom.jdk" value="java version 1.4.2_08-b03"/>
+<property category="runtime.0" name="custom.override_jdk" value="1"/>
+<property category="serverservices" name="WarnedOfLegacyToCurrentServerChange" value="1"/>
+<property category="serverservices" name="disabled.services" value="jdatastore;sqlj"/>
+<property category="serverservices" name="single.server.name" value="Tomcat 5.0"/>
+<property category="sys" name="AuthorLabel" value="@author"/>
+<property category="sys" name="Autorefresh" value="1"/>
+<property category="sys" name="BackupPath" value="bak"/>
+<property category="sys" name="CheckStable" value="1"/>
+<property category="sys" name="Company" value="MindBridge Technologies, Inc."/>
+<property category="sys" name="CompanyLabel" value="Company:"/>
+<property category="sys" name="Copyright" value="Copyright (c) 2004"/>
+<property category="sys" name="CopyrightLabel" value="Copyright:"/>
+<property category="sys" name="DefaultPath" value="src"/>
+<property category="sys" name="Description" value="MICS Data Server"/>
+<property category="sys" name="DescriptionLabel" value="Description:"/>
+<property category="sys" name="DocPath" value="doc"/>
+<property category="sys" name="ExcludeClassEnabled" value="0"/>
+<property category="sys" name="IncludeTestPath" value="1"/>
+<property category="sys" name="InstanceVisibility" value="2"/>
+<property category="sys" name="JDK" value="java version 1.5.0_03-b07"/>
+<property category="sys" name="JvmVersion" value="1.2"/>
+<property category="sys" name="LastTag" value="0"/>
+<property category="sys" name="Libraries" value="JBCL;Data Express"/>
+<property category="sys" name="MakeStable" value="0"/>
+<property category="sys" name="OutPath" value="classes"/>
+<property category="sys" name="SourcePath" value="src;test"/>
+<property category="sys" name="TestPath" value="test"/>
+<property category="sys" name="Title" value="MICS Server"/>
+<property category="sys" name="TitleLabel" value="Title:"/>
+<property category="sys" name="Version" value="3.0"/>
+<property category="sys" name="VersionLabel" value="@version"/>
+<property category="sys" name="WorkingDirectory" value="."/>
+<property category="sys" name="max.package.levels" value="1"/>
+<property category="sys" name="uidesign.size.micsServer.micsServerFrame" value="400,231"/>
+<property category="team" name="ignorePath.0" value="../MICSViewer/Tomcat"/>
+<node name="Additional Settings" type="Folder">
+<property category="sys" name="SettingsFolder" value="1"/>
+<file path="src/micsServer/micsServerApp.java">
+<property category="generated" name="JavaSoft.rmic.0" value="micsServer/micsServerApp_Stub.java"/>
+<property category="idl" name="GenerateRMI" value="true"/>
+<property category="idl" name="OtherRMIOptions" value="-v1.2"/>
+</file>
+</node>
+<node name="Native Executable" type="Archive">
+<property category="archiving" name="archiverClass" value="com.borland.jbuilder.wizard.archive.ExecutableArchiver"/>
+<property category="archiving" name="buildWithProject" value="0"/>
+<property category="archiving" name="contentRules.1" value="I:**/*.*"/>
+<property category="archiving" name="executableEnabled.1" value="1"/>
+<property category="archiving" name="executableEnabled.2" value="0"/>
+<property category="archiving" name="executableEnabled.3" value="0"/>
+<property category="archiving" name="executableEnabled.4" value="0"/>
+<property category="archiving" name="executableEnabled.5" value="0"/>
+<property category="archiving" name="executableFiles.1" value="micsServer.exe"/>
+<property category="archiving" name="executableFiles.2" value=""/>
+<property category="archiving" name="executableFiles.3" value=""/>
+<property category="archiving" name="executableFiles.4" value=""/>
+<property category="archiving" name="executableFiles.5" value=""/>
+<property category="archiving" name="libraryStates.1" value="3:JBCL"/>
+<property category="archiving" name="libraryStates.2" value="3:Data Express"/>
+<property category="archiving" name="manifestConfigFile" value="0"/>
+<property category="archiving" name="obfuscator" value="RetroGuard for J2ME"/>
+<property category="archiving" name="targetPath" value="micsServer.jar"/>
+<property category="archiving" name="usingRules" value="1"/>
+</node>
+</project>

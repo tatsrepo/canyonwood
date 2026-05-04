@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://java.sun.com/xml/ns/j2ee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://java.sun.com/xml/ns/j2ee http://java.sun.com/xml/ns/j2ee/web-app_2_4.xsd" version="2.4">
+  <jsp-config>
+    <taglib>
+      <taglib-uri>/crystal-tags-reportviewer.tld</taglib-uri>
+      <taglib-location>/WEB-INF/crystal-tags-reportviewer.tld</taglib-location>
+    </taglib>
+  </jsp-config>
+  <context-param>
+    <param-name>crystal_image_uri</param-name>
+    <param-value>crystalreportviewers10</param-value>
+  </context-param>
+  <env-entry>
+    <env-entry-name>jdbc/MICS3Java</env-entry-name>
+    <env-entry-type>java.lang.String</env-entry-type>
+    <env-entry-value>!sun.jdbc.odbc.JdbcOdbcDriver!jdbc:odbc:MICS3Java</env-entry-value>
+  </env-entry>
+</web-app>

@@ -1,0 +1,11 @@
+[PropertyInfo]
+borderLayout1,java.awt.BorderLayout,false,false, , ,false,<default>
+flowLayout1,java.awt.FlowLayout,false,false, , ,false,<default>
+JL_XYPos,javax.swing.JLabel,false,false, , ,false,<default>
+JPanelMain,javax.swing.JPanel,false,false, , ,false,<default>
+JPanelStatus,javax.swing.JPanel,false,false, , ,false,<default>
+[IconNames]
+
+
+
+

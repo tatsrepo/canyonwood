@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--JBuilder XML Project-->
+<project>
+  <property category="generalFormatting" name="blockIndent" value="4"/>
+  <property category="generalFormatting" name="tabSize" value="4"/>
+  <property category="generalFormatting" name="useTabChar" value="1"/>
+  <property category="generalFormatting2" name="blockIndent" value="4"/>
+  <property category="generalFormatting2" name="overrideBasicFormatting" value="1"/>
+  <property category="generalFormatting2" name="tabSize" value="4"/>
+  <property category="generalFormatting2" name="useTabChar" value="1"/>
+  <property category="javaFormatting" name="EventMatch" value="0"/>
+  <property category="javaFormatting" name="EventStyle" value="0"/>
+  <property category="javaFormatting" name="arrayInitDataOnNewLine" value="0"/>
+  <property category="javaFormatting" name="classBraceNextLine" value="1"/>
+  <property category="javaFormatting" name="extendsOnNewLine" value="0"/>
+  <property category="javaFormatting" name="implementsOnNewLine" value="0"/>
+  <property category="javaFormatting" name="methodBraceNextLine" value="1"/>
+  <property category="javaFormatting" name="otherBraceNextLine" value="1"/>
+  <property category="javaFormatting" name="packagePrefixGroups" value="java;javax;BLANK_LINE;java.awt;javax.swing;BLANK_LINE;org;(*)"/>
+  <property category="javaFormatting" name="wrapAtColumn" value="300"/>
+  <property category="javadoc" name="custom.tags.1" value="todo;a;To Do:"/>
+  <property category="optimize.0" name="OptimizableType" value="intuitive.ide.borland.jb10.ProfilerBootstrap"/>
+  <property category="optimize.0" name="oicc.FilterFile" value="C:\MICS3Java\micsSMS\micsSMS.oif"/>
+  <property category="optimize.0" name="oipr.FilterFile" value="C:\MICS3Java\micsSMS\micsSMS.oif"/>
+  <property category="optimize.0" name="oira.FilterFile" value="C:\MICS3Java\micsSMS\micsSMS.oif"/>
+  <property category="personality" name="personality" value=""/>
+  <property category="runtime.0" name="BuildTargetOnRun" value="com.borland.jbuilder.build.ProjectBuilder$ProjectBuildAction;make"/>
+  <property category="runtime.0" name="ConfigurationName" value="SMS"/>
+  <property category="runtime.0" name="RunnableType" value="com.borland.jbuilder.runtime.micro.MidletRunner"/>
+  <property category="runtime.0" name="custom.init_required" value="0"/>
+  <property category="runtime.0" name="enable.tcpmonitor" value="0"/>
+  <property category="runtime.0" name="enable.wsimonitor" value="0"/>
+  <property category="runtime.0" name="midlet.class" value="micsSMS.micsSMS"/>
+  <property category="runtime.0" name="midlet.emulatordevice" value="DefaultColorPhone"/>
+  <property category="runtime.0" name="midlet.jad" value="micsSMS.jad"/>
+  <property category="runtime.0" name="midlet.runoption" value="2"/>
+  <property category="runtime.0" name="tcpmonitor.listenport" value=""/>
+  <property category="runtime.0" name="tcpmonitor.targethost" value=""/>
+  <property category="runtime.0" name="tcpmonitor.targetport" value=""/>
+  <property category="runtime.0" name="wsimonitor.listenport" value=""/>
+  <property category="runtime.0" name="wsimonitor.logfile" value=""/>
+  <property category="runtime.0" name="wsimonitor.targethost" value=""/>
+  <property category="runtime.0" name="wsimonitor.targetport" value=""/>
+  <property category="serverservices" name="disabled.services" value="jdatastore;sqlj"/>
+  <property category="serverservices" name="is.single.server" value="0"/>
+  <property category="serverservices" name="single.server.name" value=""/>
+  <property category="sys" name="AuthorLabel" value="@author"/>
+  <property category="sys" name="BackupPath" value="bak"/>
+  <property category="sys" name="CheckStable" value="1"/>
+  <property category="sys" name="Company" value="MindBridge Technologies, Inc."/>
+  <property category="sys" name="CompanyLabel" value="Company:"/>
+  <property category="sys" name="Copyright" value="Copyright (c) 2003"/>
+  <property category="sys" name="CopyrightLabel" value="Copyright:"/>
+  <property category="sys" name="DefaultPath" value="src"/>
+  <property category="sys" name="Description" value="mics Short Messaging System"/>
+  <property category="sys" name="DescriptionLabel" value="Description:"/>
+  <property category="sys" name="DocPath" value="doc"/>
+  <property category="sys" name="ExcludeClassEnabled" value="0"/>
+  <property category="sys" name="IncludeTestPath" value="1"/>
+  <property category="sys" name="JDK" value="J2ME Wireless Toolkit 2.1"/>
+  <property category="sys" name="LastTag" value="0"/>
+  <property category="sys" name="Libraries" value=""/>
+  <property category="sys" name="MakeStable" value="0"/>
+  <property category="sys" name="Microdesign.size.micsSMS.micsSMSForm" value="138,184"/>
+  <property category="sys" name="OutPath" value="classes"/>
+  <property category="sys" name="SourcePath" value="src;test"/>
+  <property category="sys" name="TestPath" value="test"/>
+  <property category="sys" name="Title" value="mics SMS"/>
+  <property category="sys" name="TitleLabel" value="Title:"/>
+  <property category="sys" name="Version" value="1.0"/>
+  <property category="sys" name="VersionLabel" value="@version"/>
+  <property category="sys" name="WorkingDirectory" value="."/>
+  <property category="team" name="ignorePath.0" value="classes"/>
+  <property category="team" name="ignorePath.1" value="bak"/>
+  <property category="team" name="ignorePath.2" value="temp"/>
+  <node name="MICS" type="MicroArchive">
+    <property category="archiving" name="archiverClass" value="com.borland.jbuilder.wizard.micro.archive.MidletArchiver"/>
+    <property category="archiving" name="contentRules.1" value="I:**/*.*"/>
+    <property category="archiving" name="ignoreClasses.1" value="micsSMS.micsSMSMidlet"/>
+    <property category="archiving" name="miscTargetPath.1" value="micsSMS.jad"/>
+    <property category="archiving" name="obfuscator" value="RetroGuard for J2ME"/>
+    <property category="archiving" name="targetCompressed" value="1"/>
+    <property category="archiving" name="targetPath" value="micsSMS.jar"/>
+    <property category="archiving" name="usingRules" value="1"/>
+    <property category="archiving.micro" name="ignoreClasses.1" value="micsSMS.micsSMSMidlet"/>
+    <property category="archiving.micro" name="microEditionConfiguration" value="CLDC-1.0"/>
+    <property category="archiving.micro" name="microEditionProfile" value="MIDP-1.0"/>
+    <property category="archiving.micro" name="midlet-n-IconPath.1" value=""/>
+    <property category="archiving.micro" name="midlet-n-MainClass.1" value="micsSMS.micsSMS"/>
+    <property category="archiving.micro" name="midlet-n-Name.1" value="MICS"/>
+    <property category="archiving.micro" name="midletIgnoreClasses.1" value="micsSMS.micsSMSMidlet"/>
+    <property category="archiving.micro" name="midletName" value="MICS"/>
+    <property category="archiving.micro" name="midletObfuscator" value="RetroGuard for J2ME"/>
+    <property category="archiving.micro" name="midletVendor" value="MindBridge Technologies, Inc."/>
+    <property category="archiving.micro" name="midletVersion" value="1.0"/>
+    <property category="archiving.micro" name="obfuscator" value="RetroGuard"/>
+  </node>
+</project>
